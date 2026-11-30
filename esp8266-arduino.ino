@@ -24,7 +24,7 @@ extern "C" {
 #include <user_interface.h>
 }
 
-static const char *FW_VER = "v1.1";
+static const char *FW_VER = "v1.2";
 static const char *AP_SSID = "ESP32_PORTAL";
 static const char *AP_PASSWORD = "12345678";
 static const char *PORTAL_REDIRECT_URL = "http://192.168.4.1/";
